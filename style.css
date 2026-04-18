@@ -1,0 +1,137 @@
+body {
+    background-color: #f4f4f4;
+    font-family: sans-serif;
+}
+
+.navbar {
+    background-color: #333;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.navbar button {
+    background: none;
+    border: none;
+    color: rgb(131, 126, 126);
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px;
+    padding: 20px;
+    height: 1440px;
+}
+
+
+.card {
+   background: #f8f8f8;
+    border: 1px solid #333;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column; 
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: #000000 0px 2px 5px;
+}
+
+.card-image img {
+    width: 100%;
+    height: 200px; 
+    object-fit: cover;
+}
+
+.card-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.card-actions button {
+    flex: 1;
+    padding: 5px;
+    border: none;
+    border-radius: 3px;
+    color: white;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.btn-update { background-color: #4CAF50; } 
+.btn-delete { background-color: #ff3122; } 
+
+.card-info {
+    display: flex;
+    justify-content: space-between; 
+    padding: 10px;
+    background-color: #eee; 
+    font-size: 14px;
+}
+
+.price {
+    font-weight: bold;
+    color: #333;
+}
+
+.title {
+    color: #666;
+    font-size: 14px;
+}
+
+
+.wer {
+    color: rgb(228, 227, 226);
+     text-decoration: none;
+}
+
+.content { 
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.modal {
+
+     width: 400px;
+     background-color: rgb(211, 205, 205);
+     border-radius: 10px;
+     padding: 40px;
+     display: flex;
+     flex-direction: column;
+     gap: 20px;
+}
+
+.modal input {
+    width: 100%;
+    height: 23px;
+    border-radius: 6px;
+}
+
+.all-btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.all-btn button {
+    width: 50%;
+    height: 32px;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#save{background-color: green;}
+#cancel{background-color: red;}
