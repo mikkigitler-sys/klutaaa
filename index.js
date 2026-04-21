@@ -28,7 +28,7 @@
 // U = update PUT | PATCH
 // D = delete DELETE
 
-const API2 = "https://65ab6a1efcd1c9dcffc659a4.mockapi.io/api/v1/list";
+const API2 = "https://65ab6a1efcd1c9dcffc659a4.mockapi.io/api/v1/products";
 const productGrid = document.getElementById("product-grid");
 
 async function fetchAndRender() {

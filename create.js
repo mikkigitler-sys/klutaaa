@@ -1,4 +1,4 @@
-const API = "https://65ab6a1efcd1c9dcffc659a4.mockapi.io/api/v1/list"
+const API = "https://65ab6a1efcd1c9dcffc659a4.mockapi.io/api/v1/products"
 
 
 const title_name = document.getElementById("title");

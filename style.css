@@ -1,95 +1,122 @@
 body {
-    background-color: #f4f4f4;
-    font-family: sans-serif;
+    background-color: #0f1115;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #e6e6e6;
 }
 
+/* NAVBAR */
 .navbar {
-    background-color: #333;
-    padding: 10px;
-    margin-bottom: 20px;
+    background-color: #15181d;
+    padding: 10px 20px;
+    border-bottom: 1px solid #222;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.4);
 }
 
 .navbar button {
     background: none;
     border: none;
-    color: rgb(131, 126, 126);
-    margin-right: 15px;
+    color: #8b949e;
+    margin-right: 12px;
     cursor: pointer;
 }
 
-.container {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr); 
-    gap: 20px;
-    padding: 20px;
-    height: 1440px;
+.navbar button:hover {
+    color: #e6e6e6;
 }
 
+/* GRID */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 18px;
+    padding: 20px;
+}
 
+/* CARD */
 .card {
-   background: #f8f8f8;
-    border: 1px solid #333;
-    border-radius: 8px;
+    background: #161b22;
+    border: 1px solid #222;
+    border-radius: 10px;
     display: flex;
-    flex-direction: column; 
+    flex-direction: column;
     overflow: hidden;
-    border-radius: 15px;
-    box-shadow: #000000 0px 2px 5px;
+
+    /* мягкая тень */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+    transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+    box-shadow: 0 6px 18px rgba(0,0,0,0.45);
 }
 
 .card-image img {
     width: 100%;
-    height: 200px; 
+    height: 180px;
     object-fit: cover;
 }
 
-.card-actions {
+/* INFO */
+.card-info {
     display: flex;
     justify-content: space-between;
-    gap: 10px;
+    padding: 10px;
+    font-size: 13px;
+    color: #c9d1d9;
+}
+
+.price {
+    font-weight: 600;
+    color: #58a6ff;
+}
+
+.title {
+    color: #8b949e;
+}
+
+/* BUTTONS */
+.card-actions {
+    display: flex;
+    gap: 8px;
+    padding: 10px;
 }
 
 .card-actions button {
     flex: 1;
-    padding: 5px;
-    border: none;
-    border-radius: 3px;
-    color: white;
-    cursor: pointer;
+    padding: 6px;
+    border-radius: 6px;
     font-size: 12px;
+    cursor: pointer;
+    border: 1px solid #30363d;
+    background: transparent;
+    color: #c9d1d9;
 }
 
-.btn-update { background-color: #4CAF50; } 
-.btn-delete { background-color: #ff3122; } 
-
-.card-info {
-    display: flex;
-    justify-content: space-between; 
-    padding: 10px;
-    background-color: #eee; 
-    font-size: 14px;
+.card-actions button:hover {
+    background-color: #21262d;
 }
 
-.price {
-    font-weight: bold;
-    color: #333;
+.btn-update {
+    border-color: #238636;
+    color: #2ea043;
 }
 
-.title {
-    color: #666;
-    font-size: 14px;
+.btn-delete {
+    border-color: #da3633;
+    color: #f85149;
 }
 
-
+/* LINK */
 .wer {
-    color: rgb(228, 227, 226);
-     text-decoration: none;
+    color: #8b949e;
+    text-decoration: none;
 }
 
+/* MODAL BACKGROUND */
 .content { 
     width: 100%;
     height: 100vh;
-    background-color: rgba(0, 0, 0, 0.5);
+    background-color: rgba(0, 0, 0, 0.65);
     position: fixed;
     top: 0;
     left: 0;
@@ -98,40 +125,62 @@ body {
     align-items: center;
 }
 
-
-
+/* MODAL */
 .modal {
+    width: 380px;
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 10px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
 
-     width: 400px;
-     background-color: rgb(211, 205, 205);
-     border-radius: 10px;
-     padding: 40px;
-     display: flex;
-     flex-direction: column;
-     gap: 20px;
+    /* аккуратная тень */
+    box-shadow: 0 8px 30px rgba(0,0,0,0.6);
 }
 
 .modal input {
     width: 100%;
-    height: 23px;
+    height: 32px;
     border-radius: 6px;
+    border: 1px solid #30363d;
+    background-color: #0d1117;
+    color: #e6e6e6;
+    padding: 6px;
 }
 
+/* MODAL BUTTONS */
 .all-btn {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
+    gap: 10px;
 }
 
 .all-btn button {
     width: 50%;
-    height: 32px;
-    border: none;
-    color: white;
-    border-radius: 8px;
+    height: 34px;
+    border-radius: 6px;
+    border: 1px solid #30363d;
+    background: transparent;
+    color: #c9d1d9;
     cursor: pointer;
 }
 
-#save{background-color: green;}
-#cancel{background-color: red;}
+#save {
+    border-color: #238636;
+    color: #2ea043;
+}
+
+#cancel {
+    border-color: #da3633;
+    color: #f85149;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 18px;
+    padding: 20px;
+}
+
+
